@@ -8,7 +8,7 @@ Rename all occurences of `geokey_extension` and `geokey-extension` with the name
 - `MANIFEST.in`
 - `.travis.yml`
 - `geokey_extension/__init__.py`
-- `geokey_extension/tests/urls.py`
+- `geokey_extension/tests/test_urls.py`
 - `travis/settings/settings.py`
 
 Don't forget to rename the directories accordingly. Also, modify `geokey_extension/urls.py` and `geokey_extension/tests/test_urls.py` with your URL path, edit `README.rst` - Travis CI and Coveralls badges should have URL of your GitHub repository (your repository should be enabled on those services).
