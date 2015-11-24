@@ -11,7 +11,7 @@ Rename all occurences of `geokey_extension` and `geokey-extension` with the name
 - `geokey_extension/tests/urls.py`
 - `travis/settings/settings.py`
 
-Don't forget to rename the directories accordingly. Also, modify `geokey_extension/urls.py` and `geokey_extension/tests/urls.py` with your URL path, edit `README.rst` - Travis CI and Coveralls badges should have URL of your GitHub repository (your repository should be enabled on those services).
+Don't forget to rename the directories accordingly. Also, modify `geokey_extension/urls.py` and `geokey_extension/tests/test_urls.py` with your URL path, edit `README.rst` - Travis CI and Coveralls badges should have URL of your GitHub repository (your repository should be enabled on those services).
 
 Edit LICENSE file and change the copyright holder name. If you plan to change the license itself, change it in `setup.py` also.
 
